@@ -11,7 +11,7 @@ This page tracks what must be done to recreate all related infra.
 
   * Deno deploy added "Preview" and "Production". Add "Development" manually
 
-* Add `AZ_CLIENT_ID` and `AZ_TENANT_ID` to GitHub repo settings, for deploy to Azure
+* Add `AZ_CLIENT_ID`, `AZ_TENANT_ID` and `AZ_SUBS_ID` to GitHub repo settings, for deploy to Azure
 
 ### App
 
