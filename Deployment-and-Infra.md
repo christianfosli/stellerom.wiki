@@ -7,7 +7,9 @@ This page tracks what must be done to recreate all related infra.
 
 * Buy stellerom.no domain
 
-* Add environments {dev, prod} to GitHub repo settings
+* Add environments to GitHub repo settings
+
+  * Deno deploy added "Preview" and "Production". Add "Development" manually
 
 ### App
 
