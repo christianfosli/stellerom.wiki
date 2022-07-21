@@ -1,0 +1,32 @@
+We use continuous integration and continuous deployment using GitHub actions
+and Deno Deploy.
+However, some infrastructure components are set up manually.
+This page tracks what must be done to recreate all related infra.
+
+### General
+
+* Buy stellerom.no domain
+
+* Add environments {dev, prod} to GitHub repo settings
+
+### App
+
+* Create a project on Google Cloud
+
+  * Create API key for Google Maps
+
+* Create project on Deno Deploy with GitHub repo
+
+  * Configure API key for google maps as environment variable
+
+  * Add [www].stellerom.no as custom domain
+
+    * Update DNS config with domain registrar accordingly
+
+### Api
+
+TODO
+
+### Persistence
+
+TODO
