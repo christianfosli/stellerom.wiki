@@ -27,7 +27,12 @@ This page tracks what must be done to recreate all related infra.
 
 ### Api
 
+#### Deploy to Azure
+
 * Add `AZ_CLIENT_ID`, `AZ_TENANT_ID` and `AZ_SUBS_ID` to GitHub repo settings, for deploy to Azure
+
+* Set up federated credentials in AzureAD for the app that `AZ_CLIENT_ID` represents to allow GitHub actions
+  to login on its behalf
 
 ### Persistence
 
