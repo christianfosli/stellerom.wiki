@@ -43,3 +43,5 @@ This page tracks what must be done to recreate all related infra.
   * Add a database cluster (currently sharing between environments to be able to use the free tier - m0)
 
     * Add database users for API's, and add the passwords into GitHub environment secrets
+
+    * Whitelist IP addresses to access DB
