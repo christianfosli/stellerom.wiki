@@ -21,6 +21,8 @@ This page tracks what must be done to recreate all related infra.
 
   * Configure API key for google maps as environment variable
 
+  * Configure URL's for backend services as environment variables
+
   * Add [www].stellerom.no as custom domain
 
     * Update DNS config with domain registrar accordingly
@@ -36,4 +38,6 @@ This page tracks what must be done to recreate all related infra.
 
 ### Persistence
 
-TODO
+* Create a project on cloud.mongodb.com
+
+  * Add a database cluster (currently sharing between environments to be able to use the free tier - m0)
