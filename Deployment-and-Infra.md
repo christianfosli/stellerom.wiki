@@ -45,3 +45,8 @@ This page tracks what must be done to recreate all related infra.
     * Add database users for API's, and add the passwords into GitHub environment secrets
 
     * Whitelist IP addresses to access DB
+
+### Auth
+
+* Follow guides for Microsoft Entra External ID on https://learn.microsoft.com/en-us/entra/external-id/customers/how-to-create-external-tenant-portal
+  and the following guides (Register app, Add identity provider for google, Add user flow, add apps to user flow)
